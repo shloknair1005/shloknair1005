@@ -1,0 +1,181 @@
+{
+  "username": "shloknair1005",
+  "updated_utc": "2027-01-01 17:40 UTC",
+  "source": "graphql",
+  "public_repos": 49,
+  "owned_nonfork_repos": 47,
+  "total_stars": 1,
+  "followers": 5,
+  "total_contributions": 490,
+  "peak_week_contributions": 41,
+  "weekly_contributions": [
+    {
+      "date": "2026-05-24",
+      "count": 13
+    },
+    {
+      "date": "2026-05-31",
+      "count": 1
+    },
+    {
+      "date": "2026-06-07",
+      "count": 2
+    },
+    {
+      "date": "2026-06-14",
+      "count": 12
+    },
+    {
+      "date": "2026-06-21",
+      "count": 15
+    },
+    {
+      "date": "2026-06-28",
+      "count": 2
+    },
+    {
+      "date": "2026-07-05",
+      "count": 16
+    },
+    {
+      "date": "2026-07-12",
+      "count": 5
+    },
+    {
+      "date": "2026-07-19",
+      "count": 2
+    },
+    {
+      "date": "2026-07-26",
+      "count": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 8
+    },
+    {
+      "date": "2026-08-09",
+      "count": 13
+    },
+    {
+      "date": "2026-08-16",
+      "count": 3
+    },
+    {
+      "date": "2026-08-23",
+      "count": 1
+    },
+    {
+      "date": "2026-08-30",
+      "count": 3
+    },
+    {
+      "date": "2026-09-06",
+      "count": 4
+    },
+    {
+      "date": "2026-09-13",
+      "count": 5
+    },
+    {
+      "date": "2026-09-20",
+      "count": 0
+    },
+    {
+      "date": "2026-09-27",
+      "count": 4
+    },
+    {
+      "date": "2026-10-04",
+      "count": 12
+    },
+    {
+      "date": "2026-10-11",
+      "count": 22
+    },
+    {
+      "date": "2026-10-18",
+      "count": 5
+    },
+    {
+      "date": "2026-10-25",
+      "count": 7
+    },
+    {
+      "date": "2026-11-01",
+      "count": 27
+    },
+    {
+      "date": "2026-11-08",
+      "count": 17
+    },
+    {
+      "date": "2026-11-15",
+      "count": 14
+    },
+    {
+      "date": "2026-11-22",
+      "count": 41
+    },
+    {
+      "date": "2026-11-29",
+      "count": 20
+    },
+    {
+      "date": "2026-12-06",
+      "count": 33
+    },
+    {
+      "date": "2026-12-13",
+      "count": 19
+    },
+    {
+      "date": "2026-12-20",
+      "count": 18
+    },
+    {
+      "date": "2026-12-27",
+      "count": 23
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "count": 26,
+      "pct": 59.1,
+      "color": "#F5DE93"
+    },
+    {
+      "name": "HTML",
+      "count": 7,
+      "pct": 15.9,
+      "color": "#D4AF37"
+    },
+    {
+      "name": "Jupyter Notebook",
+      "count": 7,
+      "pct": 15.9,
+      "color": "#C58958"
+    },
+    {
+      "name": "JavaScript",
+      "count": 2,
+      "pct": 4.5,
+      "color": "#A86E58"
+    },
+    {
+      "name": "TypeScript",
+      "count": 1,
+      "pct": 2.3,
+      "color": "#8E4A5C"
+    },
+    {
+      "name": "CSS",
+      "count": 1,
+      "pct": 2.3,
+      "color": "#6E3344"
+    }
+  ],
+  "cgpa": "9.91",
+  "papers_published": 1
+}
