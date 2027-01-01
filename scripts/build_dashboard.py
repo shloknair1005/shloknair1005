@@ -544,7 +544,7 @@ def update_readme_timestamp(updated_utc: str) -> None:
         return
     text = README_PATH.read_text(encoding="utf-8")
     marker_re = re.compile(r"<!-- LAST_ETL_RUN_START -->.*?<!-- LAST_ETL_RUN_END -->", re.DOTALL)
-    replacement = f"<!-- LAST_ETL_RUN_START -->`{updated_utc}`<!-- LAST_ETL_RUN_END -->"
+    replacement = f"<!-- LAST_ETL_RUN_START --><code>{updated_utc}</code><!-- LAST_ETL_RUN_END -->"
     if marker_re.search(text):
         new_text = marker_re.sub(replacement, text)
         if new_text != text:
