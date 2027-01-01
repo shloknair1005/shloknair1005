@@ -1,64 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-label="KPI Dashboard and Contribution Activity Sparkline">
   <defs>
     <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#14070B"/>
-      <stop offset="100%" stop-color="#1C0910"/>
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0E1729"/>
     </linearGradient>
     <linearGradient id="sparkArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.01"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.01"/>
     </linearGradient>
     <linearGradient id="sparkStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C58958"/>
-      <stop offset="55%" stop-color="#D4AF37"/>
-      <stop offset="100%" stop-color="#F5DE93"/>
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.75" y="0.75" width="958.5" height="268.5" rx="14" fill="url(#panelBg)" stroke="#6B5122" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="958.5" height="268.5" rx="14" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.2"/>
   
     <g transform="translate(24, 22)">
-      <rect width="216" height="88" rx="10" fill="#240D15" stroke="#6B5122" stroke-width="1"/>
-      <rect x="16" y="0" width="52" height="2" rx="1" fill="#D4AF37"/>
-      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#B5944A">PUBLIC REPOSITORIES</text>
-      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#FAF4E6">49</text>
-      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#D0C4AE">47 owned · 1 stars</text>
+      <rect width="216" height="88" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <rect x="16" y="0" width="52" height="2" rx="1" fill="#38BDF8"/>
+      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">PUBLIC REPOSITORIES</text>
+      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#F1F5F9">49</text>
+      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#CBD5E1">47 owned · 1 stars</text>
     </g>
     <g transform="translate(256, 22)">
-      <rect width="216" height="88" rx="10" fill="#240D15" stroke="#6B5122" stroke-width="1"/>
-      <rect x="16" y="0" width="52" height="2" rx="1" fill="#D4AF37"/>
-      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#B5944A">CONTRIBUTIONS (12M)</text>
-      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#FAF4E6">490</text>
-      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#D0C4AE">Peak week: 41 commits</text>
+      <rect width="216" height="88" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <rect x="16" y="0" width="52" height="2" rx="1" fill="#38BDF8"/>
+      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">CONTRIBUTIONS (12M)</text>
+      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#F1F5F9">500</text>
+      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Peak week: 41 commits</text>
     </g>
     <g transform="translate(488, 22)">
-      <rect width="216" height="88" rx="10" fill="#240D15" stroke="#6B5122" stroke-width="1"/>
-      <rect x="16" y="0" width="52" height="2" rx="1" fill="#D4AF37"/>
-      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#B5944A">PUBLISHED RESEARCH</text>
-      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#FAF4E6">1</text>
-      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#D0C4AE">Zenodo · Best Paper Award</text>
+      <rect width="216" height="88" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <rect x="16" y="0" width="52" height="2" rx="1" fill="#38BDF8"/>
+      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">PUBLISHED RESEARCH</text>
+      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#F1F5F9">1</text>
+      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Zenodo · Best Paper Award</text>
     </g>
     <g transform="translate(720, 22)">
-      <rect width="216" height="88" rx="10" fill="#240D15" stroke="#6B5122" stroke-width="1"/>
-      <rect x="16" y="0" width="52" height="2" rx="1" fill="#D4AF37"/>
-      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#B5944A">ACADEMIC CGPA</text>
-      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#FAF4E6">9.91 / 10</text>
-      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#D0C4AE">BSc Data Science · Mumbai</text>
+      <rect width="216" height="88" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <rect x="16" y="0" width="52" height="2" rx="1" fill="#38BDF8"/>
+      <text x="16" y="26" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">ACADEMIC CGPA</text>
+      <text x="16" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#F1F5F9">9.91 / 10</text>
+      <text x="16" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#CBD5E1">BSc Data Science · Mumbai</text>
     </g>
 
   <!-- Sparkline container -->
-  <rect x="24" y="128" width="912" height="122" rx="10" fill="#240D15" stroke="#6B5122" stroke-width="1"/>
-  <text x="46" y="152" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#F5DE93">CONTRIBUTION ACTIVITY TREND</text>
-  <text x="278" y="152" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#9C737E">·  32-Week Weekly Cadence</text>
-  <text x="914" y="152" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#B5944A">PEAK: 41 / WK</text>
+  <rect x="24" y="128" width="912" height="122" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="46" y="152" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#7DD3FC">CONTRIBUTION ACTIVITY TREND</text>
+  <text x="278" y="152" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#64748B">·  32-Week Weekly Cadence</text>
+  <text x="914" y="152" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">PEAK: 41 / WK</text>
 
-  <line x1="46" y1="232" x2="914" y2="232" stroke="#3B1B24" stroke-width="1"/>
-<line x1="46" y1="199.0" x2="914" y2="199.0" stroke="#3B1B24" stroke-dasharray="3 4" stroke-width="0.9"/>
-<rect x="38.7" y="213.0" width="14.6" height="19.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="66.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="94.7" y="229.1" width="14.6" height="2.9" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="122.7" y="214.4" width="14.6" height="17.6" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="150.7" y="210.0" width="14.6" height="22.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="178.7" y="229.1" width="14.6" height="2.9" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="206.7" y="208.6" width="14.6" height="23.4" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="234.7" y="224.7" width="14.6" height="7.3" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="262.7" y="229.1" width="14.6" height="2.9" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="290.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="318.7" y="220.3" width="14.6" height="11.7" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="346.7" y="213.0" width="14.6" height="19.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="374.7" y="227.6" width="14.6" height="4.4" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="402.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="430.7" y="227.6" width="14.6" height="4.4" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="458.7" y="226.1" width="14.6" height="5.9" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="486.7" y="224.7" width="14.6" height="7.3" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="514.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="542.7" y="226.1" width="14.6" height="5.9" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="570.7" y="214.4" width="14.6" height="17.6" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="598.7" y="199.8" width="14.6" height="32.2" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="626.7" y="224.7" width="14.6" height="7.3" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="654.7" y="221.8" width="14.6" height="10.2" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="682.7" y="192.5" width="14.6" height="39.5" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="710.7" y="207.1" width="14.6" height="24.9" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="738.7" y="211.5" width="14.6" height="20.5" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="766.7" y="172.0" width="14.6" height="60.0" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="794.7" y="202.7" width="14.6" height="29.3" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="822.7" y="183.7" width="14.6" height="48.3" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="850.7" y="204.2" width="14.6" height="27.8" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="878.7" y="205.7" width="14.6" height="26.3" rx="2" fill="#D4AF37" fill-opacity="0.18"/><rect x="906.7" y="198.3" width="14.6" height="33.7" rx="2" fill="#D4AF37" fill-opacity="0.18"/>
-<path d="M 46.0 213.0 L 74.0 230.5 L 102.0 229.1 L 130.0 214.4 L 158.0 210.0 L 186.0 229.1 L 214.0 208.6 L 242.0 224.7 L 270.0 229.1 L 298.0 232.0 L 326.0 220.3 L 354.0 213.0 L 382.0 227.6 L 410.0 230.5 L 438.0 227.6 L 466.0 226.1 L 494.0 224.7 L 522.0 232.0 L 550.0 226.1 L 578.0 214.4 L 606.0 199.8 L 634.0 224.7 L 662.0 221.8 L 690.0 192.5 L 718.0 207.1 L 746.0 211.5 L 774.0 172.0 L 802.0 202.7 L 830.0 183.7 L 858.0 204.2 L 886.0 205.7 L 914.0 198.3 L 914.0 232.0 L 46.0 232.0 Z" fill="url(#sparkArea)"/>
-<path d="M 46.0 213.0 L 74.0 230.5 L 102.0 229.1 L 130.0 214.4 L 158.0 210.0 L 186.0 229.1 L 214.0 208.6 L 242.0 224.7 L 270.0 229.1 L 298.0 232.0 L 326.0 220.3 L 354.0 213.0 L 382.0 227.6 L 410.0 230.5 L 438.0 227.6 L 466.0 226.1 L 494.0 224.7 L 522.0 232.0 L 550.0 226.1 L 578.0 214.4 L 606.0 199.8 L 634.0 224.7 L 662.0 221.8 L 690.0 192.5 L 718.0 207.1 L 746.0 211.5 L 774.0 172.0 L 802.0 202.7 L 830.0 183.7 L 858.0 204.2 L 886.0 205.7 L 914.0 198.3" fill="none" stroke="url(#sparkStroke)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="774.0" cy="172.0" r="4" fill="#F5DE93" stroke="#240D15" stroke-width="1.5"/><circle cx="914.0" cy="198.3" r="4" fill="#F5DE93" stroke="#240D15" stroke-width="1.5"/>
+  <line x1="46" y1="232" x2="914" y2="232" stroke="#1E293B" stroke-width="1"/>
+<line x1="46" y1="199.0" x2="914" y2="199.0" stroke="#1E293B" stroke-dasharray="3 4" stroke-width="0.9"/>
+<rect x="38.7" y="213.0" width="14.6" height="19.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="66.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="94.7" y="229.1" width="14.6" height="2.9" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="122.7" y="214.4" width="14.6" height="17.6" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="150.7" y="210.0" width="14.6" height="22.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="178.7" y="229.1" width="14.6" height="2.9" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="206.7" y="208.6" width="14.6" height="23.4" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="234.7" y="224.7" width="14.6" height="7.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="262.7" y="229.1" width="14.6" height="2.9" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="290.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="318.7" y="220.3" width="14.6" height="11.7" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="346.7" y="213.0" width="14.6" height="19.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="374.7" y="227.6" width="14.6" height="4.4" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="402.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="430.7" y="227.6" width="14.6" height="4.4" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="458.7" y="226.1" width="14.6" height="5.9" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="486.7" y="224.7" width="14.6" height="7.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="514.7" y="230.0" width="14.6" height="2.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="542.7" y="226.1" width="14.6" height="5.9" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="570.7" y="214.4" width="14.6" height="17.6" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="598.7" y="199.8" width="14.6" height="32.2" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="626.7" y="224.7" width="14.6" height="7.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="654.7" y="221.8" width="14.6" height="10.2" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="682.7" y="192.5" width="14.6" height="39.5" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="710.7" y="207.1" width="14.6" height="24.9" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="738.7" y="211.5" width="14.6" height="20.5" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="766.7" y="172.0" width="14.6" height="60.0" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="794.7" y="202.7" width="14.6" height="29.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="822.7" y="183.7" width="14.6" height="48.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="850.7" y="204.2" width="14.6" height="27.8" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="878.7" y="205.7" width="14.6" height="26.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/><rect x="906.7" y="183.7" width="14.6" height="48.3" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+<path d="M 46.0 213.0 L 74.0 230.5 L 102.0 229.1 L 130.0 214.4 L 158.0 210.0 L 186.0 229.1 L 214.0 208.6 L 242.0 224.7 L 270.0 229.1 L 298.0 232.0 L 326.0 220.3 L 354.0 213.0 L 382.0 227.6 L 410.0 230.5 L 438.0 227.6 L 466.0 226.1 L 494.0 224.7 L 522.0 232.0 L 550.0 226.1 L 578.0 214.4 L 606.0 199.8 L 634.0 224.7 L 662.0 221.8 L 690.0 192.5 L 718.0 207.1 L 746.0 211.5 L 774.0 172.0 L 802.0 202.7 L 830.0 183.7 L 858.0 204.2 L 886.0 205.7 L 914.0 183.7 L 914.0 232.0 L 46.0 232.0 Z" fill="url(#sparkArea)"/>
+<path d="M 46.0 213.0 L 74.0 230.5 L 102.0 229.1 L 130.0 214.4 L 158.0 210.0 L 186.0 229.1 L 214.0 208.6 L 242.0 224.7 L 270.0 229.1 L 298.0 232.0 L 326.0 220.3 L 354.0 213.0 L 382.0 227.6 L 410.0 230.5 L 438.0 227.6 L 466.0 226.1 L 494.0 224.7 L 522.0 232.0 L 550.0 226.1 L 578.0 214.4 L 606.0 199.8 L 634.0 224.7 L 662.0 221.8 L 690.0 192.5 L 718.0 207.1 L 746.0 211.5 L 774.0 172.0 L 802.0 202.7 L 830.0 183.7 L 858.0 204.2 L 886.0 205.7 L 914.0 183.7" fill="none" stroke="url(#sparkStroke)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="774.0" cy="172.0" r="4" fill="#7DD3FC" stroke="#111827" stroke-width="1.5"/><circle cx="914.0" cy="183.7" r="4" fill="#7DD3FC" stroke="#111827" stroke-width="1.5"/>
 
-  <text x="46" y="244" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#9C737E">2026-05-24</text>
-  <text x="914" y="244" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#B5944A">2026-12-27</text>
+  <text x="46" y="244" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">2026-05-24</text>
+  <text x="914" y="244" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#94A3B8">2026-12-27</text>
 </svg>
