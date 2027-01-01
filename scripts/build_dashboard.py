@@ -5,7 +5,7 @@ Extract  -> GitHub GraphQL API (with REST fallback)
 Transform -> KPI totals, language mix, and 52-week contribution sparkline
 Load     -> data/metrics.json, assets/*.svg, and README.md timestamp
 
-Palette: Luxury Maroon & Gold (Oscars / The Game Awards inspired)
+Palette: Midnight Slate + Cyan & Indigo (matches LinkedIn banner)
 """
 
 from __future__ import annotations
@@ -27,31 +27,32 @@ ASSETS_DIR = ROOT / "assets"
 DATA_DIR = ROOT / "data"
 README_PATH = ROOT / "README.md"
 
-# --- Luxury Maroon & Gold Palette ---
-BG_DARK = "#14070B"
-BG_MID = "#1F0B12"
-BG_CARD = "#240D15"
-BG_CARD_ALT = "#2B1019"
-GOLD = "#D4AF37"
-GOLD_LIGHT = "#F5DE93"
-GOLD_MUTED = "#B5944A"
-BRONZE = "#C58958"
-SILVER = "#D4CFC2"
-IVORY = "#FAF4E6"
-PARCHMENT = "#D0C4AE"
-MUTED = "#9C737E"
-BORDER_GOLD = "#6B5122"
-LINE_SOFT = "#3B1B24"
+# --- Midnight Slate + Cyan & Indigo Palette ---
+BG_DARK = "#0B1120"
+BG_MID = "#0F172A"
+BG_CARD = "#111827"
+BG_CARD_ALT = "#131D31"
+GOLD = "#38BDF8"          # Primary accent: Electric Cyan
+GOLD_LIGHT = "#7DD3FC"    # Highlight accent: Sky Cyan
+GOLD_MUTED = "#94A3B8"    # Muted label slate
+BRONZE = "#F59E0B"        # Medallion Bronze (warm amber)
+SILVER = "#CBD5E1"        # Medallion Silver (cool slate)
+INDIGO = "#818CF8"        # Secondary accent: Indigo
+IVORY = "#F1F5F9"         # Primary text: crisp white-slate
+PARCHMENT = "#CBD5E1"     # Secondary text
+MUTED = "#64748B"         # Subtle axis/date labels
+BORDER_GOLD = "#1E293B"   # Clean dark slate card border
+LINE_SOFT = "#1E293B"     # Subtle dividers
 
-# Harmonized maroon/gold/champagne series colors for language bar
+# Harmonized cyan / indigo / slate series colors for language bar
 LANG_COLORS = [
-    "#F5DE93",  # Champagne gold
-    "#D4AF37",  # Burnished gold
-    "#C58958",  # Bronze
-    "#A86E58",  # Rose copper
-    "#8E4A5C",  # Velvet maroon
-    "#6E3344",  # Deep burgundy
-    "#574636",  # Antique umber
+    "#38BDF8",  # Sky cyan
+    "#818CF8",  # Indigo
+    "#22D3EE",  # Bright cyan
+    "#6366F1",  # Deep indigo
+    "#60A5FA",  # Soft blue
+    "#94A3B8",  # Slate
+    "#475569",  # Dark slate
 ]
 
 GRAPHQL_QUERY = """
@@ -245,24 +246,24 @@ def render_header_svg(metrics: dict) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-label="Shlok Nair — Data Engineering, AI/ML and Applied Research">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#120509"/>
+      <stop offset="0%" stop-color="#090F1D"/>
       <stop offset="55%" stop-color="{BG_MID}"/>
-      <stop offset="100%" stop-color="#2D0F18"/>
+      <stop offset="100%" stop-color="#172036"/>
     </linearGradient>
     <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{GOLD}" stop-opacity="0"/>
-      <stop offset="25%" stop-color="{GOLD}" stop-opacity="0.85"/>
-      <stop offset="75%" stop-color="{GOLD_LIGHT}" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="{GOLD}" stop-opacity="0"/>
+      <stop offset="28%" stop-color="{GOLD}" stop-opacity="0.85"/>
+      <stop offset="72%" stop-color="{INDIGO}" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="{INDIGO}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{GOLD_LIGHT}"/>
-      <stop offset="50%" stop-color="{GOLD}"/>
-      <stop offset="100%" stop-color="#F1D47F"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="{GOLD_LIGHT}"/>
+      <stop offset="100%" stop-color="{INDIGO}"/>
     </linearGradient>
-    <radialGradient id="glow" cx="85%" cy="30%" r="48%">
-      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="{GOLD}" stop-opacity="0"/>
+    <radialGradient id="glow" cx="84%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="{INDIGO}" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="{GOLD}" stroke-opacity="0.06" stroke-width="0.75"/>
@@ -277,24 +278,22 @@ def render_header_svg(metrics: dict) -> str:
   <rect x="36" y="1" width="888" height="2" fill="url(#goldLine)"/>
   <rect x="36" y="193" width="888" height="2" fill="url(#goldLine)"/>
 
-  <!-- Minimal geometric star/laurel motif on right -->
-  <g transform="translate(822, 98)" opacity="0.22">
-    <polygon points="0,-54 6,-18 38,-38 18,-6 54,0 18,6 38,38 6,18 0,54 -6,18 -38,38 -18,6 -54,0 -18,-6 -38,-38 -6,-18" fill="none" stroke="{GOLD_LIGHT}" stroke-width="1.2"/>
-    <circle cx="0" cy="0" r="24" fill="none" stroke="{GOLD}" stroke-width="1"/>
-    <circle cx="0" cy="0" r="4.5" fill="{GOLD_LIGHT}"/>
-  </g>
-  <!-- Subtle right-edge geometric rays -->
-  <g stroke="{GOLD}" stroke-opacity="0.16" stroke-width="1" fill="none">
-    <line x1="690" y1="0" x2="770" y2="196"/>
-    <line x1="726" y1="0" x2="806" y2="196"/>
-    <circle cx="718" cy="68" r="2.5" fill="{GOLD_LIGHT}" fill-opacity="0.55" stroke="none"/>
-    <circle cx="754" cy="128" r="2" fill="{GOLD}" fill-opacity="0.5" stroke="none"/>
+  <!-- Subtle node/pipeline motif on right (matches LinkedIn banner) -->
+  <g transform="translate(700, 18)" stroke-width="1.3" fill="none">
+    <path d="M 0 60 L 65 60 L 95 30 L 220 30" stroke="{GOLD}" stroke-opacity="0.32"/>
+    <path d="M 20 96 L 88 96 L 118 68 L 235 68" stroke="{INDIGO}" stroke-opacity="0.35"/>
+    <path d="M 10 132 L 78 132 L 108 104 L 225 104" stroke="{GOLD}" stroke-opacity="0.22"/>
+    <circle cx="65" cy="60" r="3.5" fill="{GOLD}" fill-opacity="0.8"/>
+    <circle cx="145" cy="30" r="3" fill="{GOLD_LIGHT}" fill-opacity="0.9"/>
+    <circle cx="88" cy="96" r="3.5" fill="{INDIGO}" fill-opacity="0.85"/>
+    <circle cx="168" cy="68" r="4" fill="{GOLD}" fill-opacity="0.85"/>
+    <circle cx="108" cy="104" r="3" fill="{INDIGO}" fill-opacity="0.7"/>
   </g>
 
   <!-- Live Pipeline Pill -->
   <g transform="translate(44, 34)">
-    <rect width="198" height="24" rx="12" fill="#2A0F18" stroke="{GOLD}" stroke-opacity="0.55" stroke-width="0.9"/>
-    <circle cx="15" cy="12" r="4" fill="{GOLD_LIGHT}">
+    <rect width="198" height="24" rx="12" fill="#0F1D32" stroke="{GOLD}" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="15" cy="12" r="4" fill="#34D399">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <text x="27" y="16" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="{GOLD_LIGHT}">PIPELINE STATUS: LIVE</text>
@@ -389,14 +388,14 @@ def render_kpi_dashboard_svg(metrics: dict) -> str:
   <defs>
     <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{BG_DARK}"/>
-      <stop offset="100%" stop-color="#1C0910"/>
+      <stop offset="100%" stop-color="#0E1729"/>
     </linearGradient>
     <linearGradient id="sparkArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="{GOLD}" stop-opacity="0.01"/>
+      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="{INDIGO}" stop-opacity="0.01"/>
     </linearGradient>
     <linearGradient id="sparkStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{BRONZE}"/>
+      <stop offset="0%" stop-color="{INDIGO}"/>
       <stop offset="55%" stop-color="{GOLD}"/>
       <stop offset="100%" stop-color="{GOLD_LIGHT}"/>
     </linearGradient>
@@ -424,7 +423,7 @@ def render_medallion_svg() -> str:
   <defs>
     <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{BG_DARK}"/>
-      <stop offset="100%" stop-color="#1E0A11"/>
+      <stop offset="100%" stop-color="#0F182B"/>
     </linearGradient>
     <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="{GOLD}"/>
@@ -441,8 +440,8 @@ def render_medallion_svg() -> str:
   <!-- BRONZE -->
   <g transform="translate(32, 64)">
     <rect width="262" height="146" rx="10" fill="{BG_CARD}" stroke="{BRONZE}" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect width="262" height="32" rx="10" fill="#321611"/>
-    <rect y="20" width="262" height="12" fill="#321611"/>
+    <rect width="262" height="32" rx="10" fill="#1F1912"/>
+    <rect y="20" width="262" height="12" fill="#1F1912"/>
     <circle cx="20" cy="16" r="5" fill="{BRONZE}"/>
     <text x="34" y="20" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="{BRONZE}">BRONZE  ·  INGEST</text>
 
@@ -458,8 +457,8 @@ def render_medallion_svg() -> str:
   <!-- SILVER -->
   <g transform="translate(349, 64)">
     <rect width="262" height="146" rx="10" fill="{BG_CARD}" stroke="{SILVER}" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect width="262" height="32" rx="10" fill="#2A161C"/>
-    <rect y="20" width="262" height="12" fill="#2A161C"/>
+    <rect width="262" height="32" rx="10" fill="#1A2232"/>
+    <rect y="20" width="262" height="12" fill="#1A2232"/>
     <circle cx="20" cy="16" r="5" fill="{SILVER}"/>
     <text x="34" y="20" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="{SILVER}">SILVER  ·  SYSTEMS</text>
 
@@ -475,8 +474,8 @@ def render_medallion_svg() -> str:
   <!-- GOLD -->
   <g transform="translate(666, 64)">
     <rect width="262" height="146" rx="10" fill="{BG_CARD_ALT}" stroke="{GOLD_LIGHT}" stroke-opacity="0.9" stroke-width="1.4"/>
-    <rect width="262" height="32" rx="10" fill="#3B2710"/>
-    <rect y="20" width="262" height="12" fill="#3B2710"/>
+    <rect width="262" height="32" rx="10" fill="#0F2538"/>
+    <rect y="20" width="262" height="12" fill="#0F2538"/>
     <circle cx="20" cy="16" r="5" fill="{GOLD_LIGHT}"/>
     <text x="34" y="20" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="{GOLD_LIGHT}">GOLD  ·  IMPACT</text>
 
@@ -523,7 +522,7 @@ def render_language_mix_svg(metrics: dict) -> str:
   <defs>
     <linearGradient id="lBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{BG_DARK}"/>
-      <stop offset="100%" stop-color="#1D0910"/>
+      <stop offset="100%" stop-color="#0F182B"/>
     </linearGradient>
   </defs>
 
