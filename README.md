@@ -69,7 +69,7 @@
 
 <p align="center">
   <sub>
-    Self-updating profile ETL powered by GitHub Actions (<code>scripts/build_dashboard.py</code>) · Last ETL run: <!-- LAST_ETL_RUN_START -->`2027-01-01 17:40 UTC`<!-- LAST_ETL_RUN_END --><br/>
+    Self-updating profile ETL powered by GitHub Actions (<code>scripts/build_dashboard.py</code>) · Last ETL run: <!-- LAST_ETL_RUN_START --><code>2027-01-01 17:40 UTC</code><!-- LAST_ETL_RUN_END --><br/>
     Weekly 1-page breakdowns on system design, data modeling, and API architecture on <a href="https://www.linkedin.com/in/shlok-nair/">LinkedIn</a>.
   </sub>
 </p>
